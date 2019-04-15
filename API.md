@@ -2,7 +2,7 @@
 
     <repository>
         <id>lolnet</id>
-        <url>https://api.lolnet.co.nz/maven</url>
+        <url>https://repo.lolnet.co.nz/maven</url>
     </repository>
 
     <dependency>
@@ -17,7 +17,7 @@
     repositories {
         maven {
             name = "lolnet"
-            url = "https://api.lolnet.co.nz/maven"
+            url = "https://repo.lolnet.co.nz/maven"
         }
     }
 
