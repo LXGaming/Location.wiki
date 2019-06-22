@@ -1,14 +1,14 @@
 ### Maven ###
 
     <repository>
-        <id>lolnet</id>
-        <url>https://repo.lolnet.co.nz/maven</url>
+        <id>lxgaming</id>
+        <url>https://dl.bintray.com/lxgaming/maven</url>
     </repository>
 
     <dependency>
-        <groupId>nz.co.lolnet</groupId>
+        <groupId>io.github.lxgaming</groupId>
         <artifactId>location-api</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.5</version>
         <scope>provided</scope>
     </dependency>
 
@@ -16,13 +16,13 @@
 
     repositories {
         maven {
-            name = "lolnet"
-            url = "https://repo.lolnet.co.nz/maven"
+            name = "lxgaming"
+            url = "https://dl.bintray.com/lxgaming/maven"
         }
     }
 
     dependencies {
-        provided("nz.co.lolnet:location-api:1.0.0")
+        provided("io.github.lxgaming:location-api:1.0.5")
     }
 
 ### Usage ###
