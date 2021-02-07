@@ -1,28 +1,25 @@
 ### Maven ###
 
     <repository>
-        <id>lxgaming</id>
-        <url>https://dl.bintray.com/lxgaming/maven</url>
+        <id>maven-central</id>
+        <url>https://repo.maven.apache.org/maven2/</url>
     </repository>
 
     <dependency>
         <groupId>io.github.lxgaming</groupId>
         <artifactId>location-api</artifactId>
-        <version>1.0.5</version>
+        <version>1.3.2</version>
         <scope>provided</scope>
     </dependency>
 
 ### Gradle ###
 
     repositories {
-        maven {
-            name = "lxgaming"
-            url = "https://dl.bintray.com/lxgaming/maven"
-        }
+        mavenCentral()
     }
 
     dependencies {
-        provided("io.github.lxgaming:location-api:1.0.5")
+        provided("io.github.lxgaming:location-api:1.3.2")
     }
 
 ### Usage ###
